@@ -7,6 +7,10 @@ flows:
   7b7c8428-69bc-44f4-af54-84ab59a851ad: {ver: 1, file: Sample_Demo.snapshot, comments: 1.1.1,
     author: anonymous, created: 1797447944617, flowName: Sample Demo, flowDesc: Demonstration
       of the GetFile and PutFile Processors}
+  cd2304b9-011e-45fd-b818-c7c088d8cc8a: {ver: 1, file: Input_Flow_Processing_&_Logging.snapshot,
+    comments: 1.1.1, author: anonymous, created: 1797448959042, flowName: Input Flow
+      Processing & Logging, flowDesc: 'Receives FlowFiles through an Input Port, transforms
+      content using ReplaceText, and logs FlowFile attributes using LogAttribute.'}
   6ad35350-540b-4a78-9297-7345dc732f7b: {ver: 1, file: Database_Insertion_&_SQL_Processing.snapshot,
     comments: '', author: anonymous, created: 1797448667599, flowName: Database Insertion
       & SQL Processing, flowDesc: 'Generates sample FlowFiles, inserts records into
