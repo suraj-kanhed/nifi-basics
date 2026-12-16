@@ -1,4 +1,9 @@
 flows:
+  a18ea34c-cb06-4425-8ed6-0c2a8d42076c: {ver: 1, file: FlowFile_Genneration_&_Extraction.snapshot,
+    comments: 1.1.2, author: anonymous, created: 1797448318402, flowName: FlowFile
+      Genneration & Extraction, flowDesc: 'Demonstrates FlowFile generation, content
+      transformation, attribute extraction, routing, and logging using Apache NiFi
+      processors.'}
   7b7c8428-69bc-44f4-af54-84ab59a851ad: {ver: 1, file: Sample_Demo.snapshot, comments: 1.1.1,
     author: anonymous, created: 1797447944617, flowName: Sample Demo, flowDesc: Demonstration
       of the GetFile and PutFile Processors}
