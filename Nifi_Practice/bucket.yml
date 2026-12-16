@@ -12,5 +12,10 @@ flows:
       & SQL Processing, flowDesc: 'Generates sample FlowFiles, inserts records into
       a database using PutDatabaseRecord, executes SQL operations using PutSQL, and
       logs processing details using LogAttribute.'}
+  d6cfc84c-806b-457c-a67f-bc9c17674de0: {ver: 1, file: Text_Transformation_&_Attribute_Extraction.snapshot,
+    comments: '', author: anonymous, created: 1797448852165, flowName: Text Transformation
+      & Attribute Extraction, flowDesc: 'Generates sample FlowFiles, modifies content
+      using ReplaceText, extracts attributes using ExtractText, and routes the matched
+      FlowFiles through an Output Port.'}
 layoutVer: 1
 bucketId: 869f818b-1f30-4230-89e2-4149347f9677
