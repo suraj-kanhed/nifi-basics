@@ -7,5 +7,10 @@ flows:
   7b7c8428-69bc-44f4-af54-84ab59a851ad: {ver: 1, file: Sample_Demo.snapshot, comments: 1.1.1,
     author: anonymous, created: 1797447944617, flowName: Sample Demo, flowDesc: Demonstration
       of the GetFile and PutFile Processors}
+  6ad35350-540b-4a78-9297-7345dc732f7b: {ver: 1, file: Database_Insertion_&_SQL_Processing.snapshot,
+    comments: '', author: anonymous, created: 1797448667599, flowName: Database Insertion
+      & SQL Processing, flowDesc: 'Generates sample FlowFiles, inserts records into
+      a database using PutDatabaseRecord, executes SQL operations using PutSQL, and
+      logs processing details using LogAttribute.'}
 layoutVer: 1
 bucketId: 869f818b-1f30-4230-89e2-4149347f9677
