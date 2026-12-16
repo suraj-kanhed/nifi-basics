@@ -1,0 +1,6 @@
+flows:
+  7b7c8428-69bc-44f4-af54-84ab59a851ad: {ver: 1, file: Sample_Demo.snapshot, comments: 1.1.1,
+    author: anonymous, created: 1797447944617, flowName: Sample Demo, flowDesc: Demonstration
+      of the GetFile and PutFile Processors}
+layoutVer: 1
+bucketId: 869f818b-1f30-4230-89e2-4149347f9677
